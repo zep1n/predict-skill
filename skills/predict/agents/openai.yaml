@@ -1,0 +1,4 @@
+interface:
+  display_name: "预测skill"
+  short_description: "追溯证据来源，比较不同解释，增量更新跨领域预测并在事后复盘"
+  default_prompt: "使用 $predict 研究这个问题，比较最有力的两种解释，说明哪些新证据会改变结论。"
