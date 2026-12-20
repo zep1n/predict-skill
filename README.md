@@ -2,7 +2,7 @@
 
 **给 Codex 的跨领域研究技能。** 面对十篇互相引用的报道、两个互相矛盾的版本，先找出真正能改变判断的证据。下一次有新消息，接着上次的判断往下做。等结果公布，再看当初到底猜对了什么。
 
-[下载安装包](https://github.com/zep1n/predict-skill/releases/latest/download/predict-skill-v1.0.0.zip) · [从复联推演到通用方法](docs/retrospective.md) · [完整样例](examples/museum/README.md) · [Token 实测](docs/benchmark.md) · [MIT](LICENSE)
+[下载当前版本](https://github.com/zep1n/predict-skill/archive/refs/heads/main.zip) · [从复联推演到通用方法](docs/retrospective.md) · [完整样例](examples/museum/README.md) · [Token 实测](docs/benchmark.md) · [MITNC-1.0](LICENSE)
 
 ```text
 /预测 这款产品本月会向普通用户开放吗？把官方公告和两份爆料分开看。
@@ -68,4 +68,8 @@ python3 -m unittest discover -s tests
 
 更新 Git 安装时先运行 `git pull --ff-only`，再运行原安装命令。卸载使用 `python3 install.py --uninstall`。脚本只管理自己安装的文件及前缀规则，遇到同名安装或手动修改会停止。自行加入的指令请自行移除。工作区里的研究记录不随卸载删除。
 
-[MIT License](LICENSE) · Copyright © 2026 zep1n
+## 许可
+
+本版本采用 [MIT + NO CLAUDE（MITNC-1.0）](LICENSE)。第 2 条列明了 Anthropic 等被排除的主体。历史版本的许可见各自随附的文件。
+
+Copyright © 2026 zep1n
